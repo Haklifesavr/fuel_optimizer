@@ -1,0 +1,62 @@
+# Created by https://www.gitignore.io
+
+### Python ###
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editor/IDE-specific files
+.idea/  # For PyCharm/IntelliJ
+.vscode/ # For VS Code (if you want to ignore specific workspace settings)
+*.swp
+*~
+.DS_Store # For macOS users
+
+### Django ###
+# Local settings
+local_settings.py
+.env # Environment variables file (contains secrets)
+
+# SQLite database file
+db.sqlite3
+
+# Media and static files (generated during runtime or deployment)
+media/
+static_collected/ # Or whatever you name your collected static root
+
+# Coverage reports (if you use coverage testing)
+.coverage
+htmlcov/
+*.log
+*.pot
+
+# Django migration files (only if you must, but generally should be tracked)
+# Note: It is best practice to include migration files in version control,
+# except possibly temporary auto-generated ones or specific app migrations
+# if handled carefully. The `__init__.py` in the migrations folder should
+# always be tracked.
+# For example, to ignore all migrations except __init__.py in an app named 'myapp':
+# myapp/migrations/0*.py
+

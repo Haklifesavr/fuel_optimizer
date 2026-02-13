@@ -1,7 +1,7 @@
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
-from .optimizer import RouteOptimizer
+from .services.optimizer import RouteOptimizer
 import os
 
 class OptimizeRouteView(APIView):
@@ -11,7 +11,7 @@ class OptimizeRouteView(APIView):
     @classmethod
     def get_optimizer(cls):
         if cls._optimizer is None:
-            json_path = os.path.join(os.path.dirname(__file__), 'stations_geocoded.json')
+            json_path = os.path.join(os.path.dirname(__file__), 'data', 'stations_geocoded.json')
             cls._optimizer = RouteOptimizer(json_path)
         return cls._optimizer
     

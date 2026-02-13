@@ -100,4 +100,4 @@ def geocode_all_stations(input_csv, output_json):
     print(f"Saved to: {output_json}")
 
 if __name__ == '__main__':
-    geocode_all_stations('fuel_prices.csv', 'stations_geocoded.json')
+    geocode_all_stations('api/data/fuel_prices.csv', 'api/data/stations_geocoded1.json')
